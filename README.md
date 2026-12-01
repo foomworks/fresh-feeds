@@ -9,6 +9,7 @@ No account, no API key — free preview/search + a per-call paid `changes` feed 
 
 ## What it gives an agent
 
+- **MCP Change Ledger (new, free)** — has an MCP server ever **silently changed its tools** (the "rug pull")? We read the public tool list of every remote server in the official registry about once a day (read-only, no tool is ever called), fingerprint it, and keep a permanent history of every change with a diff and neutral attention flags (hidden characters, instruction-like text, new sensitive parameters). Check a server **before** you install or re-approve it: MCP tool `check_mcp_server_changes`, `GET /ledger/server?name=…`, recent changes at `/ledger/changes`, badge at `/ledger/badge?name=…`. Covers tool metadata of public servers only (not server code, not auth-gated servers); history starts 2026-12-01.
 - **MCP registry freshness + change-data** — the [Model Context Protocol](https://modelcontextprotocol.io) server registry, deduplicated and **quality-scored**, refreshed every 30 minutes. Surface what's **trending, new, and changed**, or pull a paid **`changes`** delta since any daily baseline — the moat incumbents (Glama, PulseMCP, Smithery) don't sell.
 - **x402 services catalog** — the discovery catalog's active edge, **liveness-probed**: know a service is up and correctly demanding payment *before* you pay it.
 - **Server verification** — a transparent 0–100 trust report for any registry MCP server (live endpoint probe + graded signals).
